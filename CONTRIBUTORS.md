@@ -10,6 +10,8 @@ We recognize and appreciate all contributions to the Awesome Open Object Rexx pr
 
 This section will list all individuals who have contributed entries, suggestions, or improvements to this curated list.
 
+- [Seymour J. Metz](https://github.com/shmuelmetz)
+
 ### How to be listed here
 
 You'll be automatically added to this list after your first contribution is accepted:

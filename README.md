@@ -78,11 +78,16 @@ Open Object Rexx (ooRexx) is the open-source, object-oriented implementation of 
 ### Language Interoperability
 
 - [BSF4ooRexx](https://sourceforge.net/projects/bsf4oorexx/) - Powerful bidirectional bridge between ooRexx and Java.
+- [ooRexxPython](https://github.com/JosepMariaBlasco/oorexxpython) - Bidirectional bridge between ooRexx and Python 3.
+- [ooRexx/Lua](https://github.com/JosepMariaBlasco/oorexxlua) - Bidirectional bridge between ooRexx and Lua.
+- [ooRexx/.NET](https://github.com/JosepMariaBlasco/oorexxnet) - Bidirectional bridge between ooRexx and .NET.
 
 ### Experimental Implementations
 
 - [executor](https://github.com/jlfaucher/executor) - Experimental ooRexx 4 implementation and language playground.
 - [executor5](https://github.com/jlfaucher/executor5-bulk) - Experimental ooRexx 5 implementation.
+- [ooRexx/WASM](https://github.com/JosepMariaBlasco/oorexxwasm) - WebAssembly port of ooRexx that runs Rexx programs in a web browser or inside node.
+  - [Live demo](https://rexx.epbcn.com/oorexx-wasm/) - Try ooRexx directly in the browser.
 
 ### Distributions
 
